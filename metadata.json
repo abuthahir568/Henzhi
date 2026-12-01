@@ -1,0 +1,6 @@
+{
+  "name": "Nattu Kozhi Sandhai",
+  "description": "Tamil Nadu Poultry & Hens Marketplace (Nattu Kozhi, Seval, Kozhi Kunju, Muttai) with Tamil Voice-to-Text and complete Flutter Firebase source code.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

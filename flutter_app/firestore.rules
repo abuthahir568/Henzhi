@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /poultry_listings/{listingId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll([
+        'title', 'categoryId', 'breed', 'price', 'district', 'village', 'phoneNumber'
+      ]) && request.resource.data.price is int && request.resource.data.price > 0;
+      allow update, delete: if request.auth != null;
+    }
+  }
+}

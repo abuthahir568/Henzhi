@@ -1,0 +1,49 @@
+name: nattu_kozhi_sandhai
+description: Tamil Nadu Poultry & Hens Marketplace (Nattu Kozhi, Seval, Kozhi Kunju, Muttai, Feed & Cages) with Tamil Voice-to-Text and Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase Backend & Storage
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.0
+  firebase_storage: ^12.3.6
+
+  # Free On-Device Tamil Voice-to-Text (ta-IN)
+  speech_to_text: ^7.0.0
+  permission_handler: ^11.3.1
+
+  # Media, Direct Call & WhatsApp Launch
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+  cached_network_image: ^3.4.1
+
+  # Typography & Indian Rupee Formatting
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.jpeg"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/app_icon.jpeg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_icon.jpeg

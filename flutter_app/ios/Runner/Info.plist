@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Nattu Kozhi Sandhai</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Allows you to speak in Tamil to fill your poultry ad title and description.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Converts your Tamil speech into text for posting poultry listings.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take clear photos of your hens, roosters, chicks, or eggs to sell.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Select poultry photos from your gallery to upload to your listing.</string>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>whatsapp</string>
+		<string>tel</string>
+	</array>
+</dict>
+</plist>
